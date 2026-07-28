@@ -1,0 +1,9 @@
+[
+  {
+    "name": "basic_sales",
+    "dataset": "data/sample_sales.csv",
+    "required_sections": ["Data Overview", "Financial Analysis", "Marketing Analysis", "Recommendations"],
+    "minimum_recommendations": 3,
+    "required_evidence": ["SQL queries executed"]
+  }
+]

@@ -1,0 +1,19 @@
+# Quickstart:
+#   docker compose up --build              # Streamlit UI at http://localhost:8501 (demo mode)
+#   docker compose run --rm app python main.py --data data/sample_sales.csv --demo   # CLI
+#
+# To use real Claude analysis instead of demo mode: cp .env.example .env,
+# fill in ANTHROPIC_API_KEY, then re-run `docker compose up --build`.
+
+services:
+  app:
+    build: .
+    image: multi-agent-consultant
+    ports:
+      - "8501:8501"
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - ./outputs:/app/outputs
+    restart: unless-stopped

@@ -1,0 +1,241 @@
+order_date,region,product_category,channel,customer_type,units_sold,unit_price,unit_cost,marketing_spend
+2025-01-05,Alexandria,Apparel,Online,New,22,39.62,27.11,58.71
+2025-01-05,Alexandria,Beauty,Online,Returning,2,22.68,11.38,77.08
+2025-01-05,Mansoura,Home Goods,Online,Returning,23,53.16,35.25,20.77
+2025-01-19,Mansoura,Electronics,Retail Store,Returning,10,142.49,102.71,140.31
+2025-01-19,Cairo,Electronics,Retail Store,New,35,142.17,68.52,119.82
+2025-01-19,Giza,Apparel,Online,Returning,3,30.53,16.31,72.66
+2025-01-19,Giza,Electronics,Retail Store,New,19,104.17,61.92,117.45
+2025-01-19,Mansoura,Home Goods,Retail Store,Returning,33,56.08,27.54,80.77
+2025-01-19,Alexandria,Electronics,Online,Returning,10,109.37,51.29,238.8
+2025-01-19,Mansoura,Electronics,Online,Returning,29,143.6,96.76,223.14
+2025-01-26,Alexandria,Beauty,Online,New,16,20.98,10.29,28.21
+2025-01-26,Giza,Apparel,Online,Returning,22,40.72,23.68,417.77
+2025-01-26,Mansoura,Electronics,Online,Returning,8,111.09,59.52,364.27
+2025-02-02,Giza,Home Goods,Online,Returning,31,53.7,35.4,409.76
+2025-02-02,Mansoura,Electronics,Retail Store,Returning,38,146.93,72.18,106.86
+2025-02-02,Cairo,Electronics,Retail Store,Returning,1,103.5,50.01,43.5
+2025-02-02,Giza,Apparel,Retail Store,Returning,31,35.2,18.11,46.34
+2025-02-02,Giza,Home Goods,Online,New,18,47.15,26.98,351.38
+2025-02-09,Alexandria,Beauty,Online,Returning,11,18.5,8.8,301.41
+2025-02-09,Alexandria,Electronics,Online,Returning,2,126.39,75.44,327.84
+2025-02-09,Mansoura,Apparel,Retail Store,Returning,38,31.46,22.2,94.69
+2025-02-09,Cairo,Electronics,Online,New,4,123.02,90.26,323.72
+2025-02-09,Alexandria,Electronics,Retail Store,Returning,10,110.9,65.34,163.37
+2025-02-16,Mansoura,Electronics,Retail Store,Returning,7,134.15,77.96,56.23
+2025-02-16,Alexandria,Beauty,Retail Store,New,6,20.18,10.9,172.01
+2025-02-16,Cairo,Electronics,Online,Returning,21,129.08,84.29,0.45
+2025-02-16,Cairo,Electronics,Retail Store,New,17,127.66,95.5,7.27
+2025-02-23,Cairo,Apparel,Online,New,23,30.93,17.78,207.48
+2025-02-23,Mansoura,Electronics,Retail Store,Returning,37,107.62,51.26,75.35
+2025-02-23,Alexandria,Electronics,Online,New,16,130.24,71.0,175.73
+2025-02-23,Cairo,Electronics,Retail Store,Returning,18,144.47,93.77,31.74
+2025-03-02,Mansoura,Home Goods,Retail Store,Returning,29,46.64,28.3,88.59
+2025-03-02,Mansoura,Electronics,Retail Store,Returning,21,115.0,76.24,9.81
+2025-03-02,Alexandria,Home Goods,Online,New,38,47.14,34.94,245.6
+2025-03-02,Mansoura,Home Goods,Retail Store,Returning,17,54.87,28.74,135.82
+2025-03-02,Mansoura,Electronics,Online,Returning,3,107.77,50.8,55.67
+2025-03-09,Giza,Electronics,Online,Returning,29,135.35,95.86,258.04
+2025-03-09,Cairo,Home Goods,Online,New,1,42.41,30.2,256.52
+2025-03-09,Giza,Apparel,Online,New,10,41.67,29.68,222.96
+2025-03-09,Alexandria,Electronics,Online,Returning,26,121.59,70.77,38.52
+2025-03-09,Cairo,Apparel,Retail Store,New,31,33.46,24.22,146.61
+2025-03-16,Mansoura,Home Goods,Retail Store,Returning,1,41.43,29.29,77.78
+2025-03-16,Alexandria,Home Goods,Retail Store,Returning,18,49.67,27.47,135.35
+2025-03-16,Alexandria,Electronics,Online,New,8,108.47,76.81,23.21
+2025-03-16,Mansoura,Electronics,Online,New,16,105.72,72.31,390.89
+2025-03-16,Cairo,Home Goods,Online,New,9,52.83,25.18,313.77
+2025-03-23,Alexandria,Apparel,Online,New,4,32.16,23.06,392.93
+2025-03-23,Giza,Electronics,Retail Store,New,8,147.57,84.24,122.64
+2025-03-23,Giza,Home Goods,Retail Store,Returning,31,38.88,19.38,37.97
+2025-03-30,Mansoura,Electronics,Retail Store,New,5,140.45,102.3,150.84
+2025-03-30,Mansoura,Apparel,Online,Returning,31,38.84,25.29,153.98
+2025-03-30,Giza,Electronics,Online,Returning,34,126.7,82.76,168.57
+2025-03-30,Cairo,Home Goods,Online,New,2,47.54,25.85,161.49
+2025-03-30,Mansoura,Electronics,Online,Returning,1,147.12,105.4,206.06
+2025-03-30,Mansoura,Home Goods,Online,Returning,20,38.35,26.31,369.08
+2025-03-30,Cairo,Electronics,Online,Returning,13,128.41,84.94,202.07
+2025-04-06,Giza,Home Goods,Retail Store,New,28,43.15,20.67,82.04
+2025-04-06,Mansoura,Apparel,Online,Returning,37,30.27,17.01,45.9
+2025-04-06,Cairo,Electronics,Online,Returning,1,149.67,93.6,376.87
+2025-04-06,Cairo,Electronics,Retail Store,New,21,140.17,103.47,165.21
+2025-04-13,Mansoura,Apparel,Online,Returning,24,40.51,19.54,15.71
+2025-04-13,Mansoura,Apparel,Retail Store,Returning,33,33.01,20.11,156.19
+2025-04-13,Alexandria,Electronics,Retail Store,Returning,3,102.02,59.26,6.27
+2025-04-20,Giza,Beauty,Online,Returning,1,20.86,14.29,204.4
+2025-04-20,Mansoura,Electronics,Retail Store,Returning,26,102.26,47.6,144.27
+2025-04-20,Giza,Beauty,Retail Store,New,10,20.64,13.02,65.08
+2025-04-20,Alexandria,Apparel,Retail Store,New,35,43.64,26.6,54.45
+2025-04-20,Giza,Apparel,Online,Returning,39,42.49,22.88,232.8
+2025-04-27,Cairo,Beauty,Online,Returning,20,23.81,11.03,104.74
+2025-04-27,Alexandria,Electronics,Online,New,17,141.7,100.18,252.35
+2025-04-27,Giza,Home Goods,Online,Returning,27,40.52,19.98,213.06
+2025-04-27,Alexandria,Electronics,Online,New,17,131.1,95.92,124.45
+2025-05-04,Mansoura,Electronics,Online,Returning,12,130.21,65.26,145.69
+2025-05-04,Giza,Home Goods,Online,Returning,22,49.52,27.64,309.42
+2025-05-04,Cairo,Electronics,Online,Returning,8,124.12,82.35,58.05
+2025-05-04,Giza,Apparel,Online,Returning,19,42.05,23.7,311.52
+2025-05-04,Cairo,Home Goods,Retail Store,New,15,40.61,20.26,61.11
+2025-05-04,Cairo,Apparel,Online,New,24,31.69,21.62,419.42
+2025-05-04,Alexandria,Home Goods,Online,Returning,9,41.77,27.31,41.65
+2025-05-04,Mansoura,Apparel,Retail Store,New,11,32.63,23.38,17.97
+2025-05-04,Cairo,Electronics,Online,New,16,138.09,75.14,54.97
+2025-05-04,Cairo,Apparel,Retail Store,Returning,18,41.36,18.92,101.43
+2025-05-11,Alexandria,Beauty,Online,Returning,15,23.23,11.81,64.8
+2025-05-11,Giza,Electronics,Online,Returning,20,148.17,107.06,407.05
+2025-05-11,Cairo,Beauty,Online,Returning,33,18.12,11.17,282.34
+2025-05-11,Mansoura,Electronics,Online,Returning,38,108.61,58.79,40.73
+2025-05-11,Cairo,Electronics,Online,Returning,16,141.17,99.97,3.15
+2025-05-18,Cairo,Apparel,Online,New,37,33.42,24.43,349.07
+2025-05-18,Giza,Apparel,Online,New,19,37.51,20.49,159.01
+2025-05-18,Alexandria,Electronics,Online,Returning,6,109.71,74.87,405.47
+2025-05-18,Mansoura,Electronics,Retail Store,Returning,29,121.68,72.26,124.27
+2025-05-25,Alexandria,Electronics,Online,New,7,108.71,64.5,154.35
+2025-05-25,Cairo,Apparel,Online,New,36,35.82,21.16,380.98
+2025-05-25,Cairo,Electronics,Retail Store,New,27,148.15,74.6,164.26
+2025-05-25,Giza,Apparel,Retail Store,New,1,37.88,21.7,84.18
+2025-05-25,Mansoura,Home Goods,Retail Store,New,21,40.62,19.81,86.77
+2025-05-25,Cairo,Beauty,Retail Store,Returning,25,23.98,12.17,52.04
+2025-06-01,Giza,Electronics,Online,Returning,31,103.09,49.18,67.73
+2025-06-01,Alexandria,Home Goods,Retail Store,New,17,55.04,38.05,3.21
+2025-06-01,Alexandria,Apparel,Online,Returning,29,42.72,31.18,189.44
+2025-06-08,Mansoura,Home Goods,Online,Returning,32,43.44,28.44,83.96
+2025-06-08,Cairo,Home Goods,Retail Store,New,27,48.42,32.9,99.64
+2025-06-08,Giza,Electronics,Retail Store,New,30,149.0,83.91,159.76
+2025-06-08,Giza,Apparel,Online,New,16,33.35,22.53,315.11
+2025-06-08,Cairo,Home Goods,Online,Returning,38,46.85,27.01,95.75
+2025-06-08,Mansoura,Home Goods,Online,Returning,3,42.5,28.86,270.06
+2025-06-15,Giza,Home Goods,Retail Store,Returning,9,39.4,27.51,136.46
+2025-06-15,Alexandria,Electronics,Retail Store,Returning,8,126.22,85.02,153.2
+2025-06-15,Giza,Home Goods,Retail Store,Returning,7,38.38,20.47,176.73
+2025-06-15,Mansoura,Home Goods,Online,Returning,2,44.08,32.38,338.6
+2025-06-22,Alexandria,Electronics,Retail Store,Returning,24,115.35,62.45,114.23
+2025-06-22,Giza,Home Goods,Retail Store,Returning,22,48.43,31.99,56.92
+2025-06-22,Cairo,Electronics,Online,New,38,112.0,75.65,74.04
+2025-06-22,Mansoura,Electronics,Online,Returning,3,143.52,65.91,396.96
+2025-06-29,Alexandria,Home Goods,Online,New,38,46.77,24.79,184.34
+2025-06-29,Mansoura,Home Goods,Online,New,8,53.52,34.56,265.83
+2025-06-29,Mansoura,Home Goods,Online,Returning,3,55.85,32.03,233.29
+2025-06-29,Mansoura,Electronics,Retail Store,Returning,12,116.15,78.92,177.22
+2025-06-29,Giza,Beauty,Online,Returning,16,19.55,13.06,277.18
+2025-07-06,Alexandria,Beauty,Retail Store,Returning,12,18.32,8.49,160.5
+2025-07-06,Cairo,Beauty,Online,New,15,24.96,17.01,288.82
+2025-07-06,Cairo,Home Goods,Retail Store,New,22,50.6,32.68,179.9
+2025-07-06,Alexandria,Apparel,Online,Returning,12,43.42,23.69,21.6
+2025-07-06,Mansoura,Home Goods,Online,Returning,38,45.36,31.12,309.34
+2025-07-06,Cairo,Home Goods,Online,Returning,31,55.89,39.96,323.48
+2025-07-13,Mansoura,Apparel,Online,New,28,42.92,21.23,169.69
+2025-07-13,Giza,Electronics,Retail Store,Returning,11,113.64,67.5,41.09
+2025-07-13,Alexandria,Apparel,Retail Store,Returning,5,32.04,20.84,7.22
+2025-07-13,Alexandria,Apparel,Online,New,30,39.66,19.93,61.92
+2025-07-20,Giza,Apparel,Retail Store,New,15,41.07,22.39,52.37
+2025-07-20,Mansoura,Apparel,Retail Store,Returning,11,39.91,24.75,75.47
+2025-07-20,Alexandria,Beauty,Online,Returning,33,23.74,17.4,334.23
+2025-07-20,Alexandria,Beauty,Online,New,30,24.77,16.38,162.26
+2025-07-20,Alexandria,Electronics,Online,New,7,133.35,86.93,303.2
+2025-07-27,Alexandria,Electronics,Retail Store,New,11,122.96,63.25,42.11
+2025-07-27,Giza,Apparel,Online,Returning,21,29.82,21.05,324.63
+2025-08-10,Mansoura,Home Goods,Online,New,38,45.92,29.65,104.09
+2025-08-10,Giza,Beauty,Retail Store,Returning,4,19.74,9.93,7.25
+2025-08-10,Giza,Beauty,Online,New,34,23.83,13.03,265.53
+2025-08-10,Mansoura,Electronics,Online,New,5,122.1,82.71,161.86
+2025-08-10,Cairo,Electronics,Online,Returning,32,111.88,83.1,393.19
+2025-08-10,Mansoura,Beauty,Online,Returning,2,20.75,14.92,25.34
+2025-08-10,Cairo,Apparel,Retail Store,Returning,34,32.94,15.32,55.04
+2025-08-17,Mansoura,Electronics,Retail Store,Returning,31,127.73,77.18,83.3
+2025-08-17,Alexandria,Electronics,Online,Returning,10,125.53,78.57,35.33
+2025-08-17,Giza,Electronics,Online,New,25,118.27,60.02,389.53
+2025-08-17,Mansoura,Apparel,Retail Store,New,39,42.21,30.5,82.97
+2025-08-17,Giza,Electronics,Online,Returning,5,139.48,102.04,368.2
+2025-08-24,Cairo,Beauty,Retail Store,Returning,18,17.23,9.0,35.68
+2025-08-24,Alexandria,Beauty,Online,Returning,16,19.25,9.02,63.98
+2025-08-24,Mansoura,Electronics,Online,New,11,109.05,77.23,344.06
+2025-08-24,Mansoura,Electronics,Retail Store,Returning,11,114.23,56.03,72.37
+2025-08-31,Alexandria,Apparel,Retail Store,New,25,40.86,20.99,78.84
+2025-08-31,Cairo,Apparel,Retail Store,New,32,30.03,16.46,154.91
+2025-08-31,Giza,Electronics,Online,Returning,13,106.96,75.92,150.64
+2025-09-07,Mansoura,Apparel,Online,Returning,16,41.87,28.13,98.5
+2025-09-07,Giza,Beauty,Online,Returning,7,23.3,11.78,274.23
+2025-09-14,Mansoura,Electronics,Retail Store,Returning,3,104.56,65.59,70.85
+2025-09-14,Giza,Apparel,Online,Returning,30,29.9,15.33,69.68
+2025-09-14,Mansoura,Beauty,Online,Returning,30,17.36,12.69,25.13
+2025-09-21,Mansoura,Home Goods,Online,Returning,39,50.59,23.12,367.55
+2025-09-21,Mansoura,Electronics,Online,Returning,37,107.15,64.21,213.44
+2025-09-21,Cairo,Apparel,Retail Store,Returning,9,41.62,31.15,160.18
+2025-09-21,Mansoura,Electronics,Online,New,17,124.45,62.34,64.48
+2025-09-28,Alexandria,Home Goods,Online,Returning,7,53.99,27.48,326.51
+2025-09-28,Mansoura,Home Goods,Retail Store,New,13,50.59,27.27,164.94
+2025-09-28,Alexandria,Apparel,Online,New,12,33.94,17.73,367.21
+2025-09-28,Mansoura,Electronics,Retail Store,Returning,14,109.94,73.39,132.94
+2025-09-28,Mansoura,Home Goods,Retail Store,New,28,40.13,28.94,17.98
+2025-09-28,Giza,Home Goods,Retail Store,New,12,45.54,30.88,37.23
+2025-09-28,Mansoura,Home Goods,Online,Returning,23,54.32,26.79,64.48
+2025-09-28,Cairo,Electronics,Retail Store,Returning,16,137.77,67.42,134.51
+2025-09-28,Alexandria,Electronics,Online,Returning,11,147.89,73.4,122.36
+2025-09-28,Cairo,Home Goods,Retail Store,New,13,46.34,29.76,146.12
+2025-09-28,Mansoura,Apparel,Retail Store,Returning,23,38.58,27.57,93.98
+2025-10-05,Mansoura,Electronics,Retail Store,Returning,8,123.62,69.38,148.1
+2025-10-05,Giza,Home Goods,Online,Returning,24,46.47,24.26,108.28
+2025-10-05,Cairo,Apparel,Online,Returning,14,41.4,28.83,135.05
+2025-10-12,Alexandria,Electronics,Online,New,25,145.12,98.5,132.06
+2025-10-12,Cairo,Home Goods,Online,New,20,38.9,28.71,17.25
+2025-10-12,Cairo,Beauty,Retail Store,Returning,27,19.97,11.53,91.04
+2025-10-12,Cairo,Apparel,Online,Returning,11,36.03,25.08,74.07
+2025-10-12,Cairo,Home Goods,Online,New,27,53.28,27.38,417.51
+2025-10-19,Giza,Electronics,Retail Store,Returning,5,121.58,59.7,126.16
+2025-10-19,Alexandria,Electronics,Online,Returning,34,130.53,93.13,42.46
+2025-10-19,Alexandria,Electronics,Retail Store,Returning,10,103.3,76.19,114.4
+2025-10-19,Cairo,Electronics,Online,New,33,134.93,95.39,321.31
+2025-10-26,Alexandria,Electronics,Online,New,7,146.21,73.06,48.51
+2025-10-26,Mansoura,Home Goods,Retail Store,Returning,21,46.21,24.98,19.91
+2025-10-26,Mansoura,Apparel,Online,Returning,29,34.6,16.86,326.48
+2025-10-26,Alexandria,Apparel,Online,New,21,38.16,19.65,32.81
+2025-10-26,Alexandria,Home Goods,Online,Returning,27,41.0,29.77,143.81
+2025-10-26,Mansoura,Beauty,Retail Store,Returning,10,24.39,17.15,134.1
+2025-10-26,Alexandria,Home Goods,Online,New,36,55.93,35.36,175.4
+2025-10-26,Mansoura,Apparel,Retail Store,Returning,8,35.74,22.92,62.58
+2025-11-02,Alexandria,Beauty,Retail Store,New,35,21.15,11.52,119.1
+2025-11-02,Cairo,Home Goods,Retail Store,Returning,18,41.23,21.69,105.16
+2025-11-09,Alexandria,Electronics,Retail Store,Returning,11,133.77,82.55,119.58
+2025-11-16,Giza,Electronics,Online,New,25,130.24,85.42,190.81
+2025-11-16,Alexandria,Apparel,Retail Store,Returning,14,36.51,24.85,90.86
+2025-11-16,Alexandria,Apparel,Retail Store,New,19,42.4,28.25,140.76
+2025-11-16,Giza,Apparel,Retail Store,New,38,35.91,22.12,177.22
+2025-11-16,Giza,Apparel,Online,Returning,18,33.57,15.62,278.72
+2025-11-16,Mansoura,Apparel,Retail Store,Returning,31,33.73,18.25,4.31
+2025-11-23,Alexandria,Home Goods,Retail Store,New,10,47.61,32.85,88.95
+2025-11-23,Mansoura,Electronics,Online,New,31,142.93,79.24,247.93
+2025-11-23,Alexandria,Electronics,Online,Returning,28,116.5,66.2,0.7
+2025-11-30,Alexandria,Beauty,Online,Returning,30,19.61,11.0,79.58
+2025-11-30,Mansoura,Home Goods,Online,New,39,53.35,39.86,188.26
+2025-11-30,Giza,Beauty,Online,Returning,34,19.72,11.83,167.39
+2025-11-30,Cairo,Home Goods,Online,Returning,24,45.46,27.71,415.21
+2025-11-30,Mansoura,Electronics,Online,New,27,115.21,56.64,283.39
+2025-11-30,Giza,Home Goods,Online,New,23,50.88,37.44,262.7
+2025-11-30,Giza,Apparel,Retail Store,New,34,32.58,22.49,170.79
+2025-12-07,Giza,Apparel,Online,New,6,36.0,20.32,264.72
+2025-12-07,Mansoura,Home Goods,Retail Store,New,28,41.85,28.93,133.02
+2025-12-07,Giza,Home Goods,Retail Store,Returning,1,45.02,33.58,21.33
+2025-12-07,Mansoura,Beauty,Online,Returning,7,17.8,9.42,173.7
+2025-12-07,Giza,Electronics,Online,Returning,36,103.85,67.93,312.25
+2025-12-07,Mansoura,Home Goods,Online,Returning,7,54.73,33.95,186.91
+2025-12-14,Giza,Electronics,Online,Returning,37,128.65,82.36,58.94
+2025-12-14,Cairo,Electronics,Online,Returning,17,119.93,72.81,350.05
+2025-12-14,Mansoura,Beauty,Retail Store,Returning,6,20.5,11.58,99.54
+2025-12-14,Giza,Apparel,Online,Returning,1,37.03,21.2,373.66
+2025-12-14,Alexandria,Electronics,Online,Returning,14,138.17,98.7,78.02
+2025-12-14,Cairo,Home Goods,Online,New,35,41.99,22.08,385.08
+2025-12-14,Giza,Apparel,Online,Returning,6,35.39,21.89,380.98
+2025-12-14,Mansoura,Home Goods,Retail Store,Returning,7,49.4,36.06,12.54
+2025-12-14,Giza,Electronics,Online,Returning,21,108.7,55.06,40.66
+2025-12-14,Giza,Apparel,Retail Store,Returning,23,43.39,20.58,114.16
+2025-12-14,Mansoura,Beauty,Online,Returning,11,19.12,11.07,106.27
+2025-12-21,Cairo,Electronics,Retail Store,Returning,11,102.67,53.28,21.93
+2025-12-21,Cairo,Apparel,Retail Store,Returning,18,38.66,24.04,54.24
+2025-12-21,Mansoura,Beauty,Retail Store,Returning,12,18.88,10.34,95.32
+2025-12-21,Cairo,Home Goods,Retail Store,Returning,37,50.29,23.42,70.65
+2025-12-21,Mansoura,Electronics,Retail Store,New,23,148.67,107.17,59.79
+2025-12-28,Cairo,Apparel,Online,New,30,31.22,14.67,61.39
+2025-12-28,Cairo,Beauty,Online,Returning,32,19.03,11.93,258.79
+2025-12-28,Alexandria,Apparel,Online,Returning,30,40.24,21.58,100.1
+2025-12-28,Cairo,Apparel,Online,New,9,36.39,27.15,367.73

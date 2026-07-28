@@ -1,0 +1,34 @@
+QUARTERLY BUSINESS REVIEW - Fictional Retail Co.
+(Sample report for the RAG demo. Company and figures are fictional.)
+
+OVERVIEW
+This quarter, Fictional Retail Co. continued shifting demand toward its
+online channel while keeping retail store headcount flat. Leadership's
+stated priority is to grow overall revenue without letting fulfillment
+and marketing costs grow faster than sales.
+
+MARKET CONDITIONS
+Regional competition has intensified in the electronics category, with
+two new entrants offering aggressive discounts in Cairo and Giza. Beauty
+and apparel categories have seen more stable competitive dynamics, and
+returning customers in those categories report high satisfaction in
+informal surveys.
+
+CUSTOMER BEHAVIOR
+Returning customers continue to make up the majority of transactions.
+New customer acquisition has been increasingly driven by online channels,
+though the cost of acquiring each new online customer has been rising
+quarter over quarter, which finance has flagged as worth monitoring.
+
+STRATEGIC PRIORITIES FOR NEXT QUARTER
+1. Protect margin in the electronics category rather than chasing
+   discount-driven competitors on price.
+2. Increase investment in retention programs for returning customers,
+   who are cheaper to serve and more profitable per order.
+3. Pilot a tighter marketing spend cap per region to test whether
+   current online spend is producing proportional returns.
+
+RISKS
+The main risk called out by leadership is margin compression in
+categories facing new competition, particularly if marketing spend keeps
+rising without a matching increase in profitable revenue.

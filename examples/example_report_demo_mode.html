@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sample_sales.csv — Business Consultant Report</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #1B2430;
+  --paper: #F2F4F1;
+  --rule: #CDD3C9;
+  --flag: #A63D2F;
+  --go: #2F6E4E;
+  --muted: #6B7280;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'IBM Plex Sans', Arial, sans-serif;
+  line-height: 1.62;
+  -webkit-font-smoothing: antialiased;
+}
+.sheet { max-width: 760px; margin: 0 auto; padding: 56px 32px 100px; }
+
+.masthead { border-bottom: 2px solid var(--ink); padding-bottom: 18px; margin-bottom: 36px; }
+.kicker {
+  font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--muted);
+}
+.masthead h1 {
+  font-family: 'IBM Plex Serif', Georgia, serif; font-size: 33px; font-weight: 600;
+  margin: 10px 0 6px; letter-spacing: -0.01em;
+}
+.meta {
+  font-family: 'IBM Plex Mono', monospace; font-size: 12.5px; color: var(--muted);
+  display: flex; gap: 22px; flex-wrap: wrap; margin-top: 6px;
+}
+.meta span { white-space: nowrap; }
+
+.exec-summary {
+  font-family: 'IBM Plex Serif', Georgia, serif; font-size: 18.5px; line-height: 1.66;
+  border-left: 3px solid var(--ink); padding-left: 22px; margin: 8px 0 44px; color: var(--ink);
+}
+.exec-summary .label {
+  display: block; font-family: 'IBM Plex Mono', monospace; font-size: 11px;
+  letter-spacing: 0.12em; color: var(--muted); margin-bottom: 10px;
+}
+
+section.exhibit { margin: 40px 0; }
+.exhibit-label {
+  font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: 0.1em;
+  color: var(--muted); border-bottom: 1px solid var(--rule); padding-bottom: 9px;
+  margin-bottom: 16px; display: flex; justify-content: space-between; text-transform: uppercase;
+}
+.exhibit h2 {
+  font-family: 'IBM Plex Serif', Georgia, serif; font-size: 21px; font-weight: 600; margin: 0 0 14px;
+}
+.exhibit p { margin: 0 0 14px; }
+.exhibit ul, .exhibit ol { padding-left: 22px; margin: 0 0 14px; }
+.exhibit li { margin-bottom: 6px; }
+.exhibit strong { font-weight: 600; }
+
+/* Recommendations: ledger rows with an effort tag */
+.rec-list { list-style: none; padding: 0; counter-reset: rec; margin: 0; }
+.rec-row {
+  counter-increment: rec; position: relative; padding: 14px 0 14px 44px;
+  border-bottom: 1px solid var(--rule); display: flex; align-items: flex-start; gap: 14px;
+}
+.rec-row:last-child { border-bottom: none; }
+.rec-row::before {
+  content: counter(rec, decimal-leading-zero); position: absolute; left: 0; top: 15px;
+  font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--muted);
+}
+.rec-body { flex: 1; }
+.eff-tag {
+  font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; letter-spacing: 0.08em;
+  padding: 2px 7px; border-radius: 3px; white-space: nowrap; margin-left: 10px;
+  border: 1px solid currentColor;
+}
+.eff-low { color: var(--go); }
+.eff-med { color: var(--ink); }
+.eff-high { color: var(--flag); }
+
+.chart-wrap { margin: 8px 0 44px; }
+.chart-wrap .exhibit-label { margin-bottom: 18px; }
+
+.footer {
+  margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule);
+  font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: var(--muted);
+  display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+}
+
+@media (max-width: 620px) {
+  .sheet { padding: 34px 18px 72px; }
+  .masthead h1 { font-size: 24px; }
+  .exec-summary { font-size: 16.5px; padding-left: 16px; }
+  .meta, .footer { gap: 10px; }
+}
+@media print {
+  body { background: #fff; }
+  .rec-row { break-inside: avoid; }
+  section.exhibit { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="sheet">
+  <div class="masthead">
+    <span class="kicker">Multi-Agent Business Consultant · Confidential Draft</span>
+    <h1>sample_sales.csv — Findings &amp; Recommendations</h1>
+    <div class="meta">
+      <span>Generated Jul 22, 2026 · 02:07</span>
+      <span>Demo mode (offline)</span>
+    </div>
+  </div>
+
+  <div class="exec-summary">
+    <span class="label">Executive Summary</span>
+    <p>[DEMO MODE] This report was assembled from four independent agent passes over the uploaded dataset. Overall, the data shows clear differences in performance across segments, with margin and channel effectiveness identified as the two biggest levers. This is placeholder prose -- connect a real <code>ANTHROPIC_API_KEY</code> for genuine Claude-written analysis.</p>
+  </div>
+
+  
+    <div class="chart-wrap">
+      <div class="exhibit-label"><span>Exhibit A</span><span>units_sold by region</span></div>
+      <svg viewBox="0 0 580 168" width="100%" role="img"
+           aria-label="units_sold by region"><text x="0" y="25" font-family="IBM Plex Mono, monospace" font-size="12" fill="#1B2430">Mansoura</text><rect x="150" y="8" width="360.0" height="26" fill="#1B2430" rx="1"/><text x="520.0" y="25" font-family="IBM Plex Mono, monospace" font-size="12" fill="#6B7280">1,423</text><text x="0" y="63" font-family="IBM Plex Mono, monospace" font-size="12" fill="#1B2430">Cairo</text><rect x="150" y="46" width="293.5" height="26" fill="#1B2430" rx="1"/><text x="453.5" y="63" font-family="IBM Plex Mono, monospace" font-size="12" fill="#6B7280">1,160</text><text x="0" y="101" font-family="IBM Plex Mono, monospace" font-size="12" fill="#1B2430">Giza</text><rect x="150" y="84" width="268.7" height="26" fill="#1B2430" rx="1"/><text x="428.7" y="101" font-family="IBM Plex Mono, monospace" font-size="12" fill="#6B7280">1,062</text><text x="0" y="139" font-family="IBM Plex Mono, monospace" font-size="12" fill="#1B2430">Alexandria</text><rect x="150" y="122" width="249.4" height="26" fill="#1B2430" rx="1"/><text x="409.4" y="139" font-family="IBM Plex Mono, monospace" font-size="12" fill="#6B7280">986</text></svg>
+    </div>
+    
+
+  <section class="exhibit"><div class="exhibit-label"><span>Exhibit 1</span><span>Business Review</span></div><h2>Data Overview</h2><p>[DEMO MODE - You are the Data Analyst on a business consulting team.]
+This is a rule-based placeholder, not a real model output.</p></section><section class="exhibit"><div class="exhibit-label"><span>Exhibit 2</span><span>Business Review</span></div><h2>Financial Analysis</h2><p>[DEMO MODE - You are the Financial Analyst on a business consulting team.]
+This is a rule-based placeholder, not a real model output.</p></section><section class="exhibit"><div class="exhibit-label"><span>Exhibit 3</span><span>Business Review</span></div><h2>Marketing Analysis</h2><p>[DEMO MODE - You are the Marketing Analyst on a business consulting team.]
+This is a rule-based placeholder, not a real model output.</p></section><section class="exhibit"><div class="exhibit-label"><span>Exhibit 4</span><span>Business Review</span></div><h2>Cross-Functional Insights</h2><p>[DEMO MODE - You are the Lead Consultant moderating a discussion]
+This is a rule-based placeholder, not a real model output.</p></section><section class="exhibit"><div class="exhibit-label"><span>Exhibit 5</span><span>Business Review</span></div><h2>Recommendations</h2><ol class="rec-list">
+<li class="rec-row"><div class="rec-body"><strong>Investigate the top-performing segment identified above and reallocate budget toward it</strong> -- rationale: concentrating spend where returns are already proven compounds gains fastest.<span class="eff-tag eff-low">LOW EFFORT</span></div></li>
+<li class="rec-row"><div class="rec-body"><strong>Set a monthly margin-review checkpoint for the weakest category found above</strong> -- rationale: catching margin erosion early is cheaper than correcting it after a quarter of losses.<span class="eff-tag eff-med">MED EFFORT</span></div></li>
+<li class="rec-row"><div class="rec-body"><strong>Pilot a retention-focused offer for the customer segment with the weakest repeat-purchase signal</strong> -- rationale: retention is typically cheaper than acquisition and compounds over time.<span class="eff-tag eff-med">MED EFFORT</span></div></li>
+<li class="rec-row"><div class="rec-body"><strong>Build a lightweight weekly dashboard tracking the KPIs surfaced in this report</strong> -- rationale: turns a one-time analysis into an ongoing decision tool.<span class="eff-tag eff-high">HIGH EFFORT</span></div></li>
+</ol></section>
+
+  <div class="footer">
+    <span>Data Analyst · Financial Analyst · Marketing Analyst · Report Writer</span>
+    <span>Demo mode — no tokens used, $0.00</span>
+  </div>
+</div>
+</body>
+</html>

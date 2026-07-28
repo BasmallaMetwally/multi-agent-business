@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.git/
+.github/
+.pytest_cache/
+outputs/*.md
+outputs/*.html
+!outputs/.gitkeep
+examples/
+*.md
+!README.md
