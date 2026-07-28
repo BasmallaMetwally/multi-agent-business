@@ -11,3 +11,6 @@ markdown>=3.6
 plotly>=5.22
 redis>=5.0
 sentry-sdk>=2.0
+# Streamlit selects watchdog only on Linux; pin it explicitly so the
+# cross-platform hash lock also works in GitHub Actions.
+watchdog>=6.0,<7.0
