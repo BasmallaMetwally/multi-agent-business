@@ -9,7 +9,7 @@ and readable — please help keep it that way.
 git clone https://github.com/<your-username>/multi-agent-business-consultant.git
 cd multi-agent-business-consultant
 python3 -m venv .venv && source .venv/bin/activate
-pip install --require-hashes -r requirements.lock -r requirements-dev.lock
+pip install -r requirements.lock -r requirements-dev.lock
 pytest -v          # 60 tests, all offline, no API key needed
 python main.py --data data/sample_sales.csv --report data/sample_report.txt --demo
 ```
@@ -27,7 +27,7 @@ above runs against the offline `MockLLM` (see `llm/mock_llm.py`).
    touch `graph/orchestrator.py` or `agents/discussion.py`, re-read it
    first.
 2. **Run the full suite**: `pytest -v`. CI (`.github/workflows/tests.yml`)
-   runs the same command on Python 3.11 and 3.12 — if it fails locally, it
+   runs the same command on Python 3.12 — if it fails locally, it
    will fail there too.
 3. **Keep functions framework-agnostic where the project already is.**
    `llm/base.py` defines `BaseLLM` specifically so `ClaudeLLM` and

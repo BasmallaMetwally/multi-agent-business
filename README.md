@@ -1,7 +1,7 @@
 # 📊 Multi-Agent Business Consultant
 
 [![Tests](https://img.shields.io/badge/tests-60%20passing-brightgreen)](#testing)
-[![Python](https://img.shields.io/badge/python-3.11%20%7C%203.12-blue)](#quickstart)
+[![Python](https://img.shields.io/badge/python-3.12-blue)](#quickstart)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Docker](https://img.shields.io/badge/docker-ready-2496ED?logo=docker&logoColor=white)](#docker-fastest-path-no-local-python-needed)
 <!-- Once this is pushed to your own GitHub repo, you can swap the line
@@ -182,7 +182,7 @@ trust these headers when the proxy strips user-supplied copies.
 ## Testing
 
 ```bash
-pip install --require-hashes -r requirements.lock -r requirements-dev.lock
+pip install -r requirements.lock -r requirements-dev.lock
 pytest -v
 ```
 

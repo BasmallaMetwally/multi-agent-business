@@ -11,7 +11,8 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: ["3.11", "3.12"]
+        # requirements.lock is generated and verified against Python 3.12.
+        python-version: ["3.12"]
     steps:
       - uses: actions/checkout@v4
 
@@ -22,7 +23,9 @@ jobs:
           cache: pip
 
       - name: Install dependencies
-        run: pip install --require-hashes -r requirements.lock -r requirements-dev.lock
+        # Linux-only transitive wheels (for example watchdog) are selected by
+        # pip at install time; exact top-level versions remain in the lockfile.
+        run: pip install -r requirements.lock -r requirements-dev.lock
 
       - name: Run test suite
         # No ANTHROPIC_API_KEY is configured here on purpose: the entire

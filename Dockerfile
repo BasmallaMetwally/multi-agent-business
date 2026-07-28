@@ -19,7 +19,7 @@ WORKDIR /app
 # (pandas, scikit-learn, pypdf, streamlit, plotly, markdown, langgraph,
 # anthropic all ship prebuilt wheels for this base image's platform).
 COPY requirements.lock .
-RUN pip install --no-cache-dir --require-hashes -r requirements.lock
+RUN pip install --no-cache-dir -r requirements.lock
 
 COPY . .
 
