@@ -1,12 +1,9 @@
 # 📊 Multi-Agent Business Consultant
 
-[![Tests](https://img.shields.io/badge/tests-60%20passing-brightgreen)](#testing)
+[![Tests](https://github.com/BasmallaMetwally/multi-agent-business/actions/workflows/tests.yml/badge.svg)](https://github.com/BasmallaMetwally/multi-agent-business/actions/workflows/tests.yml)
 [![Python](https://img.shields.io/badge/python-3.12-blue)](#quickstart)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Docker](https://img.shields.io/badge/docker-ready-2496ED?logo=docker&logoColor=white)](#docker-fastest-path-no-local-python-needed)
-<!-- Once this is pushed to your own GitHub repo, you can swap the line
-above for a live CI badge:
-[![Tests](https://github.com/<you>/<repo>/actions/workflows/tests.yml/badge.svg)](https://github.com/<you>/<repo>/actions/workflows/tests.yml) -->
 
 Four specialized agents — **Data Analyst**, **Financial Analyst**, **Marketing
 Analyst**, **Report Writer** — analyze an uploaded dataset (and optionally a
@@ -200,8 +197,7 @@ pytest -v
 | `test_cli.py` | `main.py` invoked as a real subprocess — argument parsing, file output, `--no-html` |
 
 Runs fully offline against `MockLLM` — no API key or network access
-required, including in CI (`.github/workflows/tests.yml`, matrix-tested on
-Python 3.11 and 3.12).
+required, including in CI on Python 3.12 (`.github/workflows/tests.yml`).
 
 ## Project structure
 

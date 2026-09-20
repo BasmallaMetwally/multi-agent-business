@@ -8,7 +8,7 @@
 
 ## Testing
 
-- [ ] `pytest -v` passes locally (49+ tests)
+- [ ] `pytest -v` passes locally (60 tests)
 - [ ] Added/updated tests for the behavior this PR changes
 - [ ] Ran `python main.py --data data/sample_sales.csv --report data/sample_report.txt --demo` and checked the output
 - [ ] If this touches `app.py`: ran `streamlit run app.py` and clicked through the affected tab(s)
